@@ -43,7 +43,7 @@
         "squizlabs/php_codesniffer": "^3.7 || ^4.0",
         "symfony/yaml": "^6.0|^7.0",
         "symfony/var-dumper": "^6.0|^7.2",
-        "tightenco/duster": "3.4.7"
+        "tightenco/duster": "3.4.8"
     },
     "suggest": {
         "opis/json-schema": "^2.6 for JSON Schema validation.",
