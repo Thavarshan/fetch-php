@@ -1,3 +1,10 @@
+> [!WARNING]
+> **Project status: Sunset (10 December 2026)**
+>
+> This project is no longer actively maintained. I am winding down active development of my PHP projects and shifting my focus to **Python, Rust, and TypeScript**. There are no plans for new features or routine releases, and compatibility updates, issue triage, pull-request reviews, and security fixes are not guaranteed. Existing releases and the project history remain available under the current licence. If you rely on this project, please plan to maintain it in your own environment or consider maintaining a fork.
+
+---
+
 # Fetch PHP
 
 **JavaScript-inspired `fetch()` for PHP 8.3+.** Make HTTP requests with a
